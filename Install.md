@@ -9,3 +9,15 @@ php composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
 
+# install CakePHP
+
+```
+php composer.phar create-project --prefer-dist cakephp/app todo
+# Set Folder Permissions ? (Default to Y) [Y,n]? Y
+```
+
+# start mysql
+
+```
+sudo service mysqld start
+```
