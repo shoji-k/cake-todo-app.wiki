@@ -11,14 +11,20 @@ php composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
 
-# install CakePHP
+## before installing CakePHP
+
+```
+sudo yum install -y php56-intl php56-mbstring
+```
+
+## install CakePHP
 
 ```
 php composer.phar create-project --prefer-dist cakephp/app todo
 # Set Folder Permissions ? (Default to Y) [Y,n]? Y
 ```
 
-# start mysql
+## start mysql
 
 ```
 sudo service mysqld start
